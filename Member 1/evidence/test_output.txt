@@ -1,0 +1,10 @@
+test_failed_attempt_does_not_commit_watermark_and_recovers (test_member1.MemberOneTests.test_failed_attempt_does_not_commit_watermark_and_recovers) ... ok
+test_fixed_seed_batch_counts_and_landing_layout (test_member1.MemberOneTests.test_fixed_seed_batch_counts_and_landing_layout) ... ok
+test_metadata_and_adf_design_capture_parameterized_contract (test_member1.MemberOneTests.test_metadata_and_adf_design_capture_parameterized_contract) ... ok
+test_metadata_driven_full_and_incremental_ingestion (test_member1.MemberOneTests.test_metadata_driven_full_and_incremental_ingestion) ... ok
+test_renamed_required_column_is_rejected_without_watermark (test_member1.MemberOneTests.test_renamed_required_column_is_rejected_without_watermark) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.603s
+
+OK

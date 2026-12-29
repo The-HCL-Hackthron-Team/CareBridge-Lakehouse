@@ -1,0 +1,27 @@
+{
+  "deployment_status": "SIMULATED",
+  "pipeline_name": "pl_ingest",
+  "parameters": ["ingest_date", "batch_id"],
+  "lookup": {
+    "dataset": "ds_config",
+    "first_row_only": false
+  },
+  "foreach_items": "@activity('Lookup1').output.value",
+  "copy": {
+    "source_dataset": "ds_csv",
+    "retry": 2,
+    "retry_interval_seconds": 30,
+    "folder_expression": "@concat('source=',item().source,'/ingest_date=',pipeline().parameters.ingest_date,'/batch_id=',pipeline().parameters.batch_id)",
+    "file_expression": "@concat(item().source,'.csv')"
+  },
+  "success_log_fields": [
+    "pipeline_run_id", "source", "batch_id", "start_time", "end_time",
+    "status", "rows_read", "rows_written", "checksum_sha256"
+  ],
+  "failure_log_fields": [
+    "pipeline_run_id", "source", "batch_id", "start_time", "end_time",
+    "status", "rows_read", "rows_written", "error_message"
+  ],
+  "identity": "Data Factory managed identity",
+  "storage_authentication": "Managed identity; no account key"
+}

@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "clinics": {
+      "format": "csv",
+      "load_type": "full",
+      "watermark_column": "",
+      "key": "clinic_id",
+      "columns": ["clinic_id", "clinic_name", "city", "region", "active_flag"]
+    },
+    "patients": {
+      "format": "csv",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "key": "patient_id",
+      "columns": ["patient_id", "full_name", "date_of_birth", "city", "registration_date", "source_system", "updated_at"]
+    },
+    "appointments": {
+      "format": "csv",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "key": "appointment_id",
+      "columns": ["appointment_id", "patient_id", "clinic_id", "appointment_datetime", "appointment_status", "booking_channel", "updated_at"]
+    },
+    "visits": {
+      "format": "csv",
+      "load_type": "incremental",
+      "watermark_column": "visit_datetime",
+      "key": "visit_id",
+      "columns": ["visit_id", "appointment_id", "patient_id", "clinic_id", "visit_datetime", "visit_type", "visit_status"]
+    },
+    "billing": {
+      "format": "csv",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "key": "bill_id",
+      "columns": ["bill_id", "visit_id", "bill_date", "gross_amount", "discount_amount", "net_amount", "bill_status", "updated_at"]
+    },
+    "payments": {
+      "format": "csv",
+      "load_type": "incremental",
+      "watermark_column": "payment_datetime",
+      "key": "payment_id",
+      "columns": ["payment_id", "bill_id", "payment_datetime", "payment_amount", "payment_status", "payment_reference"]
+    }
+  },
+  "adf_demo_sources": ["patients", "appointments", "billing"],
+  "adf_retry_count": 2,
+  "adf_retry_interval_seconds": 30
+}

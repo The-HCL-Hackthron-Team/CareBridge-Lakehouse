@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carebridge-member1-ingestion"
+version = "1.0.0"
+description = "Member 1 local equivalent for CareBridge lakehouse storage and ingestion"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+carebridge = "carebridge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["carebridge*"]
