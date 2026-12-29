@@ -1,0 +1,5 @@
+      source batch_id record_key                             reason
+appointments     B001    A900001                     unknown clinic
+appointments     B001        NaN                           null key
+appointments     B001    A900003 bad timestamp appointment_datetime
+     billing     B001    B900001            bad amount gross_amount
