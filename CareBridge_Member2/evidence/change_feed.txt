@@ -1,0 +1,3 @@
+bill_id bill_status     _change_type
+B000001   CORRECTED  update_preimage
+B000001     CHECKED update_postimage

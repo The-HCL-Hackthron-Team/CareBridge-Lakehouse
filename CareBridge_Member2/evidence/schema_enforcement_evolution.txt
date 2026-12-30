@@ -1,0 +1,4 @@
+REFUSED: Cast error: Cannot cast string 'x' to value of Int64 type
+ id name extra
+  1    a   NaN
+  2    b   new

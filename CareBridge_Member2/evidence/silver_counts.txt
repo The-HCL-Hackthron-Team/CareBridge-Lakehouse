@@ -1,0 +1,6 @@
+clinics      10
+patients     4050
+appointments 15800
+visits       12405
+billing      7000
+payments     6275
