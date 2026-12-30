@@ -1,2 +1,0 @@
-first run  rows=4253 current=4051 billing=7000
-replay     rows=4253 current=4051 billing=7000

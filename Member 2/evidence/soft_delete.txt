@@ -1,3 +1,0 @@
-patient_id    city  seq      effective_from        effective_to  current_flag  is_deleted
-    P00200 Chennai    0 2026-01-21 13:15:00 2026-06-04 10:00:00         False       False
-    P00200     NaN    2 2026-06-04 10:00:00                 NaT          True        True
